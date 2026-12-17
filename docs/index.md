@@ -47,6 +47,14 @@ Panduan dan ilmu emas untuk anda yang nak mulakan simpanan emas di Public Gold.
 
 <div class="grid cards" markdown>
 
+- [![Pengagihan pendapatan ASB 2026, 6.00 sen seunit](assets/og-asb-2026.jpg){ loading=lazy }](artikel/dividen-asb-2026-6-sen-seunit-tertinggi-7-tahun.md)
+
+    <span class="cat-badge">Matlamat Simpanan</span>
+
+    **[Dividen ASB 2026 Keluar 6.00 Sen Seunit, Tertinggi Dalam 7 Tahun](artikel/dividen-asb-2026-6-sen-seunit-tertinggi-7-tahun.md)**
+
+    6.00 sen seunit, 5.85 sen selepas zakat. Kenapa konsisten bina tapak simpanan lebih penting daripada peratus.
+
 - [![Laporan Kosmo, 61 peratus rakyat tiada simpanan kecemasan RM1,000](assets/og-simpanan-kecemasan.jpg){ loading=lazy }](artikel/61-peratus-rakyat-tiada-simpanan-kecemasan-rm1000.md)
 
     <span class="cat-badge">Matlamat Simpanan</span>
